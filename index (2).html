@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Red Social tipo Facebook</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding-bottom: 40px; /* espacio para footer fijo */
+  }
+  header {
+    background-color: #1877f2;
+    color: white;
+    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header .logo {
+    font-weight: bold;
+    font-size: 24px;
+  }
+  header nav a {
+    color: white;
+    margin-left: 15px;
+    text-decoration: none;
+    font-weight: 600;
+  }
+  .container {
+    display: flex;
+    max-width: 1000px;
+    margin: 20px auto;
+  }
+  aside {
+    width: 250px;
+    background: white;
+    padding: 15px;
+    margin-right: 20px;
+    border-radius: 8px;
+  }
+  main {
+    flex: 1;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+  }
+  .post {
+    background: #e9ebee;
+    border-radius: 8px;
+    padding: 12px;
+    margin-bottom: 20px;
+  }
+  .post h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+  }
+  .post p {
+    font-size: 14px;
+  }
+  footer {
+    background: #1877f2;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    box-sizing: border-box;
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="logo">Facebook</div>
+    <nav>
+      <a href="#">Inicio</a>
+      <a href="#">Amigos</a>
+      <a href="#">Mensajes</a>
+      <a href="#">Notificaciones</a>
+    </nav>
+  </header>
+  <div class="container">
+    <aside>
+      <h2>Menú</h2>
+      <ul>
+        <li><a href="#">Noticias</a></li>
+        <li><a href="#">Eventos</a></li>
+        <li><a href="#">Grupos</a></li>
+        <li><a href="#">Marketplace</a></li>
+      </ul>
+    </aside>
+    <main>
+      <div class="post">
+        <h3>Juan Pérez</h3>
+        <p>¡Hoy fue un gran día en la playa!</p>
+      </div>
+      <div class="post">
+        <h3>Ana García</h3>
+        <p>Amando el nuevo diseño de Facebook.</p>
+      </div>
+      <div class="post">
+        <h3>Carlos López</h3>
+        <p>Echando un vistazo a las nuevas actualizaciones.</p>
+      </div>
+      <div class="post">
+        <h3>María Rodríguez</h3>
+        <p>Fotos increíbles del viaje de fin de semana.</p>
+      </div>
+      <div class="post">
+        <h3>Pedro Sánchez</h3>
+        <p>¿Alguien quiere unirse al grupo de lectura?</p>
+      </div>
+    </main>
+  </div>
+  <footer>
+    © 2025 Facebook, Inc. Derechos reservados.
+  </footer>
+</body>
+</html>
